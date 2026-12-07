@@ -65,7 +65,7 @@ export default function ReadingsPanel({ reading = null, _previousReading = null,
         value={reading?.methane ?? null}
         unit="ppm"
         zone={reading?.methane_zone ?? 'safe'}
-        icon="co2"
+        icon="gas_meter"
         changed={changedMetrics.methane}
       />
       <SensorCard
