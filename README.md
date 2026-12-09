@@ -2,7 +2,7 @@
 
 **Real-time Cowshed IoT Environmental Monitoring & Farm Management Platform**
 
-![Prohori Dashboard Cover](docs/screenshots/cover.png)
+![Prohori Dashboard Demo](videos/video.gif)
 
 Prohori Dashboard is a full-stack monitoring web application built for the **Prohori** cowshed IoT sensor product by **Adorsho Pranisheba**. It tracks real-time environmental telemetry (**Ammonia**, **Methane**, **Humidity**, and **Temperature**), delivers automated threshold alerts, enables district-level farm oversight, and supports real-time farmer–manager communication.
 
@@ -47,18 +47,59 @@ Livestock environments require continuous air-quality and thermal oversight to p
 
 ## Screenshots
 
-> **Note:** Replace the placeholder paths below with captured screenshots from your running application (e.g., stored in `docs/screenshots/`).
+### Authentication & Onboarding
 
 | View | Preview |
 |---|---|
-| **Farmer Dashboard (Light Mode)** | `![Farmer Dashboard Light](docs/screenshots/dashboard-light.png)` |
-| **Farmer Dashboard (Dark Mode)** | `![Farmer Dashboard Dark](docs/screenshots/dashboard-dark.png)` |
-| **Trend Chart & Threshold Bands** | `![Trend Chart](docs/screenshots/trend-chart.png)` |
-| **Calendar & Reading Log** | `![Calendar and Reading Log](docs/screenshots/calendar-log.png)` |
-| **Farmer ↔ Manager Messaging** | `![Real-time Messaging](docs/screenshots/messaging.png)` |
-| **Settings & Accessibility** | `![Settings Page](docs/screenshots/settings.png)` |
-| **Admin Managers & Assigned Farmers** | `![Admin Managers](docs/screenshots/admin-managers.png)` |
-| **Mobile View (360px)** | `![Mobile 360px View](docs/screenshots/mobile-360px.png)` |
+| **Login** | ![Login Page](screenshot/login%20page.png) |
+| **Register (Light Mode)** | ![Register Page Light](screenshot/register%20page2.png) |
+| **Register (Dark Mode)** | ![Register Page Dark](screenshot/register%20page%20dark%20mode.png) |
+
+### Farmer Portal
+
+| View | Preview |
+|---|---|
+| **Dashboard & Trend Chart** | ![Farmer Dashboard](screenshot/dashboard.png) |
+| **Reading Log** | ![Reading Log](screenshot/reading%20log.png) |
+| **Calendar & Daily Min/Max** | ![Calendar](screenshot/calendar.png) |
+| **My Devices** | ![My Devices](screenshot/my%20devices.png) |
+| **Request Device** | ![Request Device](screenshot/request%20device.png) |
+| **Notifications** | ![Notifications](screenshot/notification.png) |
+| **Farmer ↔ Manager Messaging** | ![Farmer Messaging](screenshot/message%20customer's%20end.png) |
+| **Farmer Profile** | ![Farmer Profile](screenshot/profile.png) |
+
+### District Manager Portal
+
+| View | Preview |
+|---|---|
+| **Manager Overview** | ![Manager Overview](screenshot/manager%20dashboard.png) |
+| **Registered Farmers** | ![Manager Registered Farmers](screenshot/managers%20reg%20farmers.png) |
+| **Device Requests** | ![Manager Requests](screenshot/mangers%20requests.png) |
+| **Manager Profile** | ![Manager Profile](screenshot/managers%20profile.png) |
+| **Manager Settings** | ![Manager Settings](screenshot/managers%20settings.png) |
+
+### Admin Portal
+
+| View | Preview |
+|---|---|
+| **Admin Overview** | ![Admin Overview](screenshot/admin%20overview.png) |
+| **Managers & Assigned Farmers** | ![Admin Managers](screenshot/admins%20managers%20section.png) |
+| **Admin Profile** | ![Admin Profile](screenshot/admins%20profile.png) |
+
+### Settings & Accessibility
+
+| View | Preview |
+|---|---|
+| **Appearance & Language** | ![Settings Appearance](screenshot/settings.png) |
+| **Threshold Guide & Reset** | ![Settings Threshold Guide](screenshot/settings%202.png) |
+
+### Data Annotation & Monitoring Context
+
+| View | Preview |
+|---|---|
+| **Smart PSS Cow Monitoring** | ![Smart PSS Cow Monitoring](screenshot/data%20annotation%20smart%20pss%20cow%20monitoring.jpeg) |
+| **Harness Data Export** | ![Harness Data Export](screenshot/data%20annotation%20harness%20data%20export.jpeg) |
+| **Data Annotation Sheet** | ![Data Annotation Sheet](screenshot/data%20annotation%20excel%20sheet.jpeg) |
 
 ---
 
