@@ -93,14 +93,6 @@ Livestock environments require continuous air-quality and thermal oversight to p
 | **Appearance & Language** | ![Settings Appearance](screenshot/settings.png) |
 | **Threshold Guide & Reset** | ![Settings Threshold Guide](screenshot/settings%202.png) |
 
-### Data Annotation & Monitoring Context
-
-| View | Preview |
-|---|---|
-| **Smart PSS Cow Monitoring** | ![Smart PSS Cow Monitoring](screenshot/data%20annotation%20smart%20pss%20cow%20monitoring.jpeg) |
-| **Harness Data Export** | ![Harness Data Export](screenshot/data%20annotation%20harness%20data%20export.jpeg) |
-| **Data Annotation Sheet** | ![Data Annotation Sheet](screenshot/data%20annotation%20excel%20sheet.jpeg) |
-
 ---
 
 ## Architectural Solution
